@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nueva Reserva</title>
+</head>
+<body>
+    <h1>Nueva Reserva</h1>
+    <form method="POST">
+        {% csrf_token %}
+        <label>Nombre:</label><br>
+        <input type="text" name="nombre_cliente" required><br>
+        <label>Fecha:</label><br>
+        <input type="date" name="fecha" required><br>
+        <label>Hora:</label><br>
+        <input type="time" name="hora" required><br>
+        <label>Personas:</label><br>
+        <input type="number" name="personas" required><br>
+        <button type="submit">Guardar</button>
+    </form>
+</body>
+</html>
